@@ -1,0 +1,170 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: rgb(153, 221, 248);
+    align-items: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+   
+}
+.container{
+    background-color: white;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 900px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0  4px 20px rgba(0,0,0,0.1);
+
+}
+.head{
+  font-size: 2.3rem;
+  margin: 40px 0;
+}
+.topic{
+    margin-bottom: 10px;
+}
+.topic-btn{
+    background-color: skyblue;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    margin: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+.topic-btn:hover{
+    background-color: rgb(84, 179, 216);
+    transform: scale(1.05);
+}
+.content-box{
+    background-color: rgb(35, 35, 35);
+    color: white;
+    padding: 20px 20px;
+    border-radius: 5px;
+    text-align: left;
+    transition: all 1.5s ease;
+}
+.fade{
+    animation: fadeIn 0.5s ease;
+}
+@keyframes fadeIn{
+   from{opacity: 0; transform: translateY(10px);}
+   to {opacity: 1; transform: translateY(0);}
+}
+#refreshBtn{
+     background-color: rgb(35, 35, 35);
+     border-radius: 5px;
+     color: white;
+     border: none;
+     padding: 10px 20px;
+     cursor: pointer;
+     margin: 5px;
+     font-size: 15px;
+     transition: 0.5s ease;
+}
+#refreshBtn:hover{
+    transform: scale(1.05);
+}
+table{
+width:100%;
+table-layout: fixed;
+word-wrap: break-word;
+}
+
+th, td{
+padding:6px;
+font-size:12px;
+}
+
+
+
+/* ---------- Responsive ---------- */
+
+/* Tablet */
+@media (max-width:768px){
+
+.head{
+    font-size:1.8rem;
+}
+
+.topic-btn{
+    font-size:14px;
+    padding:8px 14px;
+}
+
+.container{
+    padding:20px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:480px){
+
+.head{
+    font-size:1.4rem;
+}
+
+.topic{
+    flex-direction:column;
+}
+
+.topic-btn{
+    width:100%;
+}
+
+.content-box{
+    font-size:14px;
+}
+
+table{
+font-size:11px;
+}
+
+th, td{
+padding:5px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
